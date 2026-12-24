@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokenbeacon-mcp"
+version = "0.1.0"
+description = "Compare LLM API relay prices and replay 24-hour gateway latency rankings via MCP or CLI"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["mcp>=1.26,<2", "pydantic>=2.11,<3"]
+
+[project.urls]
+Homepage = "https://tokenbeacon.cc/"
+Repository = "https://github.com/liukaixuan1163523145-web/tokenbeacon-mcp"
+
+[project.scripts]
+tokenbeacon-mcp = "tokenbeacon_mcp:main"
+tokenbeacon = "tokenbeacon_cli:main"
+
+[tool.setuptools]
+py-modules = ["tokenbeacon_cli", "tokenbeacon_mcp", "tokenbeacon_core"]
